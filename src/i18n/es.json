@@ -52,11 +52,10 @@
     "join": {
       "step1": "Unite al grupo de testers de Google (un clic).",
       "cta1": "Unirme al grupo",
-      "step2": "Abrí el enlace de prueba de la app y tocá «Convertirme en tester».",
+      "step2": "Abrí el enlace de prueba de la app, tocá «Convertirme en tester» e instalala desde Google Play con la misma cuenta de Google.",
       "cta2": "Abrir enlace de prueba",
-      "step3": "Instalá la app desde Google Play con la misma cuenta de Google.",
       "cta3": "Abrir en Google Play",
-      "hint3": "Si no aparece o la pantalla queda en negro, abrí Play Store y buscá la app por nombre. Puede tardar un rato en aparecer después de unirte."
+      "hint2": "Si no aparece o la pantalla queda en negro, abrí Play Store y buscá la app por nombre. Puede tardar un rato en aparecer después de unirte."
     },
     "leaveHeading": "Cómo darte de baja",
     "leave": {
